@@ -1,7 +1,7 @@
 import open3d as o3d
 import numpy as np
 
-p=o3d.io.read_point_cloud('splat.ply')
+p=o3d.io.read_point_cloud('test.ply')
 
 num_points = np.asarray(p.points).shape[0]
 print("Number of points:", num_points)
@@ -17,4 +17,4 @@ print("XYZ example:", xyz[:5])   # first 5 points
 colors = np.asarray(p.colors)
 print(colors.shape)
 
-# o3d.visualization.draw_geometries([p])
+o3d.visualization.draw_geometries([p])
